@@ -1,6 +1,6 @@
 # aws-rds-microsoft-sql-server-2017-cis-baseline
 
-An InSpec Profile to validate the secure configuration of AWS RDS instance of Microsoft SQL Server 2017 (Express Edition), against [CIS](https://www.cisecurity.org/cis-benchmarks/)'s Benchmark for Microsoft SQL Server 2017 version 1.2.0.
+InSpec profile with tests mapped to the [CIS Microsoft SQL Server 2017 Benchmark v1.2.0](https://www.cisecurity.org/cis-benchmarks/). Note that the execution of this profile does not constitute a formal validation of any software system against any CIS Benchmark; for full validation, use [CIS SecureSuite](https://www.cisecurity.org/cis-securesuite).
 
 ## Getting Started  
 
